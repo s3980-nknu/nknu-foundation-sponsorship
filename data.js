@@ -1,5 +1,5 @@
 window.FUND_DATA = {
-  "generated_at": "2026-12-07T05:42",
+  "generated_at": "2026-12-08T09:23",
   "sources": [
     {
       "name": "千佛山慈善基金會",
@@ -247,8 +247,8 @@ window.FUND_DATA = {
       },
       "foundation": {
         "url": "https://kingcar.org.tw/project/501525",
-        "ok": true,
-        "title": "Making sure you're not a bot!"
+        "ok": false,
+        "error": "403 Client Error: Forbidden for url: https://kingcar.org.tw/.within.website/?redir=https%3A%2F%2Fkingcar.org.tw%2Fproject%2F501525"
       }
     },
     {
@@ -271,7 +271,7 @@ window.FUND_DATA = {
   ],
   "club_notices": {
     "ok": true,
-    "checked": "2026-12-07T05:42",
+    "checked": "2026-12-08T09:23",
     "items": [
       {
         "category": "活動快報",
