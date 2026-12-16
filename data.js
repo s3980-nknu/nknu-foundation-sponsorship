@@ -1,5 +1,5 @@
 window.FUND_DATA = {
-  "generated_at": "2026-12-15T17:55",
+  "generated_at": "2026-12-16T10:47",
   "sources": [
     {
       "name": "千佛山慈善基金會",
@@ -271,7 +271,7 @@ window.FUND_DATA = {
   ],
   "club_notices": {
     "ok": true,
-    "checked": "2026-12-15T17:55",
+    "checked": "2026-12-16T10:47",
     "items": [
       {
         "category": "活動快報",
