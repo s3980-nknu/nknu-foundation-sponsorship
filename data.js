@@ -1,5 +1,5 @@
 window.FUND_DATA = {
-  "generated_at": "2026-12-20T03:12",
+  "generated_at": "2026-12-21T03:35",
   "sources": [
     {
       "name": "千佛山慈善基金會",
@@ -264,14 +264,14 @@ window.FUND_DATA = {
       "school": null,
       "foundation": {
         "url": "https://patronc.cathaylife.com.tw/ODAY/F1/ODAYF100",
-        "ok": true,
-        "title": "獎學金申請｜國泰卓越獎助計劃｜支持有志青年｜ 國泰慈善基金會 ｜國泰公益集團"
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='patronc.cathaylife.com.tw', port=443): Max retries exceeded with url: /ODAY/F1/ODAYF100 (Caused by NameResolutionError(\"HTTPSConnectio"
       }
     }
   ],
   "club_notices": {
     "ok": true,
-    "checked": "2026-12-20T03:12",
+    "checked": "2026-12-21T03:35",
     "items": [
       {
         "category": "活動快報",
