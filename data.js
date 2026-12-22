@@ -1,5 +1,5 @@
 window.FUND_DATA = {
-  "generated_at": "2026-12-21T03:35",
+  "generated_at": "2026-12-22T05:08",
   "sources": [
     {
       "name": "千佛山慈善基金會",
@@ -265,13 +265,13 @@ window.FUND_DATA = {
       "foundation": {
         "url": "https://patronc.cathaylife.com.tw/ODAY/F1/ODAYF100",
         "ok": false,
-        "error": "HTTPSConnectionPool(host='patronc.cathaylife.com.tw', port=443): Max retries exceeded with url: /ODAY/F1/ODAYF100 (Caused by NameResolutionError(\"HTTPSConnectio"
+        "error": "403 Client Error: Forbidden for url: https://patronc.cathaylife.com.tw/ODAY/F1/ODAYF100"
       }
     }
   ],
   "club_notices": {
     "ok": true,
-    "checked": "2026-12-21T03:35",
+    "checked": "2026-12-22T05:08",
     "items": [
       {
         "category": "活動快報",
