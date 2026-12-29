@@ -1,5 +1,5 @@
 window.FUND_DATA = {
-  "generated_at": "2026-12-28T04:16",
+  "generated_at": "2026-12-29T05:35",
   "sources": [
     {
       "name": "千佛山慈善基金會",
@@ -264,14 +264,14 @@ window.FUND_DATA = {
       "school": null,
       "foundation": {
         "url": "https://patronc.cathaylife.com.tw/ODAY/F1/ODAYF100",
-        "ok": false,
-        "error": "403 Client Error: Forbidden for url: https://patronc.cathaylife.com.tw/ODAY/F1/ODAYF100"
+        "ok": true,
+        "title": "獎學金申請｜國泰卓越獎助計劃｜支持有志青年｜ 國泰慈善基金會 ｜國泰公益集團"
       }
     }
   ],
   "club_notices": {
     "ok": true,
-    "checked": "2026-12-28T04:16",
+    "checked": "2026-12-29T05:35",
     "items": [
       {
         "category": "活動快報",
