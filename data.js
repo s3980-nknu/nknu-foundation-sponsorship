@@ -1,5 +1,5 @@
 window.FUND_DATA = {
-  "generated_at": "2026-12-30T04:34",
+  "generated_at": "2026-12-31T04:41",
   "sources": [
     {
       "name": "千佛山慈善基金會",
@@ -264,15 +264,26 @@ window.FUND_DATA = {
       "school": null,
       "foundation": {
         "url": "https://patronc.cathaylife.com.tw/ODAY/F1/ODAYF100",
-        "ok": true,
-        "title": "獎學金申請｜國泰卓越獎助計劃｜支持有志青年｜ 國泰慈善基金會 ｜國泰公益集團"
+        "ok": false,
+        "error": "403 Client Error: Forbidden for url: https://patronc.cathaylife.com.tw/ODAY/F1/ODAYF100"
       }
     }
   ],
   "club_notices": {
     "ok": true,
-    "checked": "2026-12-30T04:34",
+    "checked": "2026-12-31T04:41",
     "items": [
+      {
+        "category": "活動快報",
+        "url": "https://sso.nknu.edu.tw/News/lastNews.aspx?UNID=DAA040FCD71A27BC86B4E4C298339D56EB0C66F4",
+        "title": "轉知社團法人中華民國牧愛生命協會辦理寒假生活輔導營志工招募",
+        "unit": "學生事務處課外活動指導組",
+        "start": "2026-12-31",
+        "end": "2027-01-16",
+        "unid": "DAA040FCD71A27BC86B4E4C298339D56EB0C66F4",
+        "first_seen": "2026-12-31T04:41",
+        "is_new": true
+      },
       {
         "category": "活動快報",
         "url": "https://sso.nknu.edu.tw/News/lastNews.aspx?UNID=8C2CA3C2EBDBF007775A97247C0C55A4EE559893",
